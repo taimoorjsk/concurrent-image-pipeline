@@ -1,0 +1,17 @@
+# CMake Build directory
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+
+# Executables
+image_pipeline
+*.out
+*.exe
+
+# Image assets (Keep the folders, ignore the contents)
+assets/input/*
+assets/output/*
+!assets/input/.gitkeep
+!assets/output/.gitkeep
